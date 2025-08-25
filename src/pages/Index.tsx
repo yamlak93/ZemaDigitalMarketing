@@ -1,0 +1,39 @@
+import Navigation from "@/components/Navigation";
+import HeroSection from "@/components/HeroSection";
+import AboutSection from "@/components/AboutSection";
+import ServicesSection from "@/components/ServicesSection";
+import PortfolioSection from "@/components/PortfolioSection";
+import ContactSection from "@/components/ContactSection";
+import Footer from "@/components/Footer";
+
+const Index = () => {
+  return (
+    <div className="min-h-screen bg-background">
+      <Navigation />
+      
+      <main>
+        <HeroSection />
+        
+        <div id="about">
+          <AboutSection />
+        </div>
+        
+        <div id="services">
+          <ServicesSection />
+        </div>
+        
+        <div id="portfolio">
+          <PortfolioSection />
+        </div>
+        
+        <div id="contact">
+          <ContactSection />
+        </div>
+      </main>
+      
+      <Footer />
+    </div>
+  );
+};
+
+export default Index;
